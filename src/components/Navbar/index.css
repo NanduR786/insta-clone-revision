@@ -1,0 +1,105 @@
+.navbar {
+    display: flex;
+    position: fixed;
+    background-color: white;
+    width: 100vw;
+    border-bottom: 1px solid #dbdbdb;
+    z-index: 10;
+}
+
+.navbar-section {
+    width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.navbar-section img {
+    width: 70px;
+    height: 35px;
+    opacity: 1;
+
+}
+
+.brand-logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.brand-logo-container h1 {
+    color: #262626;
+    font-size: 20px;
+}
+
+.nav-items-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav-search-container {
+    display: flex;
+    align-items: center;
+    border: 1px solid #dbdbdb;
+    border-radius: 2px;
+    overflow: hidden;
+    background-color: #fafafa;
+}
+
+.nav-search-input {
+    border: none;
+    padding: 6px 8px;
+    width: 220px;
+    font-size: 12px;
+    outline: none;
+    background-color: transparent;
+}
+
+.nav-search-input::placeholder {
+    color: #999999;
+}
+
+.nav-search-icon {
+    width: 32px;
+    height: 100%;
+    background-color: #e4e4e4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-left: 1px solid #dbdbdb;
+    font-size: 12px;
+}
+
+.nav-link {
+    border: none;
+    background-color: transparent;
+    font-size: 14px;
+    color: #262626;
+    cursor: pointer;
+}
+
+.nav-link-active {
+    color: #4094EF;
+    font-weight: 500;
+}
+
+.nav-logout-button {
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: #FFFFFF;
+    padding: 8px 16px;
+    border-radius: 5px;
+    background-color: #4094EF;
+    border: none;
+    cursor: pointer;
+}

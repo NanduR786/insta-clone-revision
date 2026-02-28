@@ -1,0 +1,109 @@
+.login-page-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+}
+
+.login-img-container {
+    width: 50%;
+}
+
+.login-img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.login-form-container {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    gap: 20px;
+    padding: 20px;
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    justify-content: flex-start;
+}
+.login-form-container img {
+    width: 100%;
+    height: 100px;
+    object-fit: contain;
+    align-self: center;
+    margin-bottom: 20px;
+}
+
+.login-form-container-input h1 {
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0px;
+    text-align: center;
+    color: #000;
+    text-align: center;
+}
+
+.login-form-container-input {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.login-form-container-input-error {
+    font-family: Roboto;
+    color: #EF4444;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0%;
+}
+.login-form-container-input button {
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: #FFFFFF;
+    width: 100%;
+    height: 40px;
+    border-radius: 5px;
+    background-color: #4094EF;
+    border: none;
+    cursor: pointer;
+}
+
+.login-form-container-input input {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: left;
+    color: #000;
+    background-color: #EEEEEE;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    width: 100%;
+    height: 40px;
+    outline: none;
+}
+
+@media screen and (max-width: 768px) {
+    .login-img-container{
+        display: none;
+    }
+
+    .login-page-container{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
